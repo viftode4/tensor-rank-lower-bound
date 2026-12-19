@@ -2,8 +2,10 @@
 
 Two bilinear schemes for multiplication modulo x^n over GF(2).
 
-- `t10_rank30.txt`: 30 products for n = 10 (Wang's table in `summary/prev_results_polynomial/prev_results.csv` lists 31).
-- `t11_rank34.txt`: 34 products for n = 11 (the table lists 36).
+- `t10_rank30.txt`: 30 products for n = 10 (Wang's table in `summary/prev_results_polynomial/prev_results.csv` lists 31). Found independently by pallav0107 (manifest timestamped before issue #2) and by SLIME; credit both.
+- `t11_rank34.txt`: 34 products for n = 11 (the table lists 36). SLIME's.
+
+The n = 9 row (25 products, F2 only) is pallav0107's; this directory has no n = 9 scheme.
 
 File format: each line `A B C` in hex. The scheme outputs the bits C whenever the parity of the bits of `a` selected by A and the parity of the bits of `b` selected by B are both 1.
 
