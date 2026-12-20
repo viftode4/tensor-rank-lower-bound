@@ -20,3 +20,11 @@ Add `--all` to test all 2^(2n) input pairs directly (slow).
 SHA-256: t10_rank30.txt a100348b4fe1aff60d82336737800c6a9e04c96bf656a61e76f5dca94f5a195f, t11_rank34.txt 805f4d61005d07004fb0b687a2a6a9a08b244c29fbe08d45bf533d19ccdcf633.
 
 This directory is outside the Bazel build and does not change the verifier or the lower-bound certificates. It is only an upper-bound witness check.
+
+## Lean check (independent of the Python script)
+
+`check_truncated.lean` restates the same basis-pair check in Lean 4 and asks the kernel to decide it:
+
+    ~/.elan/bin/lean upper_bound/gf2_truncated/check_truncated.lean   # Lean 4.37.1, exit 0 = both schemes pass
+
+A corrupted copy (one bit of the first n=10 row changed) fails with `decide proved that the proposition ... is false`.
