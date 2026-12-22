@@ -2,10 +2,10 @@
 
 Two bilinear schemes for multiplication modulo x^n over GF(2).
 
-- `t10_rank30.txt`: 30 products for n = 10 (Wang's table in `summary/prev_results_polynomial/prev_results.csv` lists 31). Found independently by pallav0107 (manifest timestamped before issue #2; preprint https://pallav0107.github.io/papers/truncated-products/) and by SLIME; credit both.
+- `t10_rank30.txt`: 30 products for n = 10 (Wang's table in `summary/prev_results_polynomial/prev_results.csv` lists 31). Found independently by pallav0107 (manifest timestamped before issue #2; preprint https://pallav0107.github.io/papers/truncated-products/ and arXiv https://arxiv.org/abs/2612.34217) and by SLIME; credit both.
 - `t11_rank34.txt`: 34 products for n = 11 (the table lists 36). SLIME's.
 
-- `t9_rank25.txt`: 25 products for n = 9 over GF(2) (table row was 27, Cenk-Ozbudak). Found independently by pallav0107 (manifest timestamped 2 Dec, before issue #2; preprint https://pallav0107.github.io/papers/truncated-products/) and by SLIME (scheme posted on issue #2, comment 7565629639, 9 Dec). Credit both. Valid over F2 only; no integer identity is claimed.
+- `t9_rank25.txt`: 25 products for n = 9 over GF(2) (table row was 27, Cenk-Ozbudak). Found independently by pallav0107 (manifest timestamped 2 Dec, before issue #2; preprint https://pallav0107.github.io/papers/truncated-products/ and arXiv https://arxiv.org/abs/2612.34217) and by SLIME (scheme posted on issue #2, comment 7565629639, 9 Dec). Credit both. Valid over F2 only; no integer identity is claimed.
 
 File format: each line `A B C` in hex. The scheme outputs the bits C whenever the parity of the bits of `a` selected by A and the parity of the bits of `b` selected by B are both 1.
 
